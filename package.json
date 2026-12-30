@@ -1,0 +1,16 @@
+{
+  "name": "ksense-risk-scoring",
+  "version": "1.0.0",
+  "description": "Patient risk scoring against the DemoMed Healthcare API",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "report": "node src/cli.js report",
+    "submit": "node src/cli.js submit",
+    "submit:confirm": "node src/cli.js submit --confirm",
+    "test": "node --test"
+  }
+}
